@@ -1,5 +1,9 @@
 # SIM 保号
 
+[![README 访问次数](https://hits.sh/github.com/Lessar762/sim-keepalive.svg?style=flat-square&label=README%20%E8%AE%BF%E9%97%AE&color=007ec6)](https://hits.sh/github.com/Lessar762/sim-keepalive/)
+[![发布下载次数](https://img.shields.io/github/downloads/Lessar762/sim-keepalive/total?style=flat-square&label=%E5%8F%91%E5%B8%83%E4%B8%8B%E8%BD%BD&color=2ea44f)](https://github.com/Lessar762/sim-keepalive/releases)
+[![GitHub Star 数](https://img.shields.io/github/stars/Lessar762/sim-keepalive?style=flat-square&label=Stars&color=f59e0b)](https://github.com/Lessar762/sim-keepalive/stargazers)
+
 [English](README.md) · [下载 APK](https://github.com/Lessar762/sim-keepalive/releases/latest)
 
 通过指定的 SIM 发出一次小流量请求，适用于将付费数据计入保号活动的预付费号码。

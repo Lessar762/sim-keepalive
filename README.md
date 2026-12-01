@@ -1,5 +1,9 @@
 # SIM Keepalive
 
+[![README views](https://hits.sh/github.com/Lessar762/sim-keepalive.svg?style=flat-square&label=README%20views&color=007ec6)](https://hits.sh/github.com/Lessar762/sim-keepalive/)
+[![Release downloads](https://img.shields.io/github/downloads/Lessar762/sim-keepalive/total?style=flat-square&label=Release%20downloads&color=2ea44f)](https://github.com/Lessar762/sim-keepalive/releases)
+[![GitHub stars](https://img.shields.io/github/stars/Lessar762/sim-keepalive?style=flat-square&label=Stars&color=f59e0b)](https://github.com/Lessar762/sim-keepalive/stargazers)
+
 [简体中文](README.zh-CN.md) · [Download the APK](https://github.com/Lessar762/sim-keepalive/releases/latest)
 
 An Android utility that makes a small mobile-data request on a selected SIM. It is intended for prepaid plans that count billable data toward keeping a number active.
